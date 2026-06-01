@@ -1,0 +1,18 @@
+{
+  "high": {
+    "species": [
+      "Superb Fairywren"
+    ],
+    "min_confidence": 0.70
+  },
+  "medium": {
+    "species": [
+      "Laughing Kookaburra",
+      "Magpie-lark"
+    ],
+    "min_confidence": 0.70
+  },
+  "low": {
+    "default_min_confidence": 0.60
+  }
+}

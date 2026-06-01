@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 465,
+  "sender_email": "your_sender_email@example.com",
+  "sender_password_env": "BIRDNET_ALERT_EMAIL_PASSWORD",
+  "recipient_emails": [
+    "your_recipient_email@example.com"
+  ],
+  "subject_prefix": "[BirdNET-Pi Alert]"
+}

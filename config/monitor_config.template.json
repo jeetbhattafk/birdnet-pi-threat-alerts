@@ -1,0 +1,22 @@
+{
+  "database_path": "/home/pi/BirdNET-Pi/scripts/birds.db",
+  "poll_interval_seconds": 5,
+  "alert_priorities": ["HIGH"],
+  "min_alert_interval_seconds": 30,
+  "log_csv_path": "logs/alerts.csv",
+  "ffmpeg_bin": "ffmpeg",
+  "audio_search_dirs": [
+    "/home/pi/BirdNET-Pi/birdnet/audio",
+    "/home/pi/BirdSongs",
+    "/home/pi/BirdNET-Pi"
+  ],
+  "detection_query": "SELECT * FROM detections ORDER BY id DESC LIMIT 1",
+  "column_map": {
+    "id": "id",
+    "timestamp": "timestamp",
+    "species": "species",
+    "scientific_name": "scientific_name",
+    "confidence": "confidence",
+    "audio_path": "audio_path"
+  }
+}

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Local configuration with secrets or machine-specific paths
+config/email_config.json
+config/monitor_config.json
+*.env
+.env
+
+# BirdNET-Pi generated data and sensitive evidence
+*.db
+*.sqlite
+*.sqlite3
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+logs/*.csv
+logs/*.log
+!logs/.gitkeep
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

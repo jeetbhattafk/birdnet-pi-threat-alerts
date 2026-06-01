@@ -1,0 +1,4 @@
+# This prototype uses Python standard-library modules only.
+# External system dependency: ffmpeg
+# Install on Raspberry Pi OS with:
+# sudo apt update && sudo apt install -y ffmpeg sqlite3
